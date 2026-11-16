@@ -1,7 +1,11 @@
+
 .DS_Store
-__pycache__/
-sponsorship/prev.png
-sponsorship/p?.png
+.env
+.env.*
 .netlify/
-sponsorship/contacts.local.json
+__pycache__/
+node_modules/
 sponsorship/*-with-contacts.*
+sponsorship/contacts.local.json
+sponsorship/p?.png
+sponsorship/prev.png
