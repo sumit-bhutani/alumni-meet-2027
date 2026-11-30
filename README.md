@@ -201,6 +201,12 @@ Notes:
 
 ---
 
+**Tappable PDF:** `flyer/flyer.pdf` is the same flyer with a clickable "Register now" block (images cannot carry links). Rebuild it after any change:
+
+```bash
+cd flyer && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf=flyer.pdf "file://$PWD/flyer.html"
+```
+
 ## 8. The sponsorship pamphlet
 
 Edit packages, benefits and contacts in `sponsorship/build_pamphlet.py`, then rebuild:

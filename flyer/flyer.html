@@ -2,6 +2,8 @@
 <html lang="en"><head><meta charset="utf-8"><title>Jashn-e-Yaarana 2027 flyer</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <style>
+@page { size: 1080px 1920px; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 :root { --bg:#faf7f2; --ink:#1d1416; --muted:#6a5b5d; --maroon:#701818; --deep:#2a0b0e; --line:#ddd3c6; --surface:#f1ebe2; --cream:#fbf6ef; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 1080px; height: 1920px; background: var(--bg); color: var(--ink); font-family: "Hanken Grotesk", system-ui, sans-serif; }
@@ -47,7 +49,7 @@ td.p.now { background: #f1dcd8; color: var(--maroon); }
 .save { margin: auto 56px 0; text-align: center; color: var(--maroon); }
 .save b { display: block; font-size: 62px; line-height: 1.06; }
 .save span { display: block; font-size: 33px; font-weight: 700; color: var(--ink); margin-top: 8px; }
-.reg { margin: auto 56px 44px; background: var(--maroon); color: var(--cream); border-radius: 22px; text-align: center; padding: 24px 20px 26px; }
+.reg { display: block; text-decoration: none; margin: auto 56px 44px; background: var(--maroon); color: var(--cream); border-radius: 22px; text-align: center; padding: 24px 20px 26px; }
 .reg b { display: block; font-size: 38px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .reg span { display: block; font-size: 32px; margin-top: 6px; font-weight: 500; }
 </style></head>
@@ -90,5 +92,5 @@ td.p.now { background: #f1dcd8; color: var(--maroon); }
   </div>
 
   <div class="save"><b>Save $210 (35%) on Couple Tickets!</b><span>Book by December 15, 2026</span></div>
-  <div class="reg"><b>Register now</b><span>dcedit.org/events/2027/register.html</span></div>
+  <a class="reg" href="https://dcedit.org/events/2027/register.html"><b>Register now ↗</b><span>dcedit.org/events/2027/register.html</span></a>
 </div></body></html>
