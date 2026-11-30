@@ -116,7 +116,7 @@ alumni-meet-2027/
 │   ├── site.js              Nav, countdown, price-window logic
 │   └── images/              Photos (see section 9)
 ├── flyer/
-│   ├── flyer.html           Flyer source (1080×1080)
+│   ├── flyer.html           Flyer source (1080×1920)
 │   ├── flyer.png            Exported flyer for WhatsApp and social
 │   └── hero-skyline.jpg
 └── sponsorship/
@@ -191,12 +191,12 @@ The dcedit.org owner (Vishal Kumar) uploads the site as a zip and asked for a **
 
 ```bash
 cd flyer
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --window-size=1080,1080 --virtual-time-budget=8000 --screenshot=flyer.png "file://$PWD/flyer.html"
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --window-size=1080,1920 --virtual-time-budget=8000 --screenshot=flyer.png "file://$PWD/flyer.html"
 ```
 
 Notes:
-- The flyer is shared as a small image on WhatsApp, so text is large. A committee reviewer said the first version's fonts were too small. Keep text at roughly 20px or more on the 1080px canvas.
-- The bottom box says "Registration Page coming soon". Replace it with the real link or a QR code when the registration site exists.
+- The flyer is shared as a small image on WhatsApp, so text is large. A committee reviewer said the first version's fonts were too small. Keep text at roughly 20px or more on the 1080px-wide canvas.
+- The flyer carries the ticket pricing table (Presale through Dec 15, 2026; Early Bird Dec 16, 2026 to Jan 15, 2027; Market Price from Jan 16, 2027), the "Save $210 (35%) on Couple Tickets" line and the registration address dcedit.org/events/2027/register.html. Update the "Open now" column and the savings line when a price window closes.
 - The flyer has no contact email yet.
 
 ---
